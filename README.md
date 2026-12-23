@@ -1,6 +1,6 @@
 # Ateliê da Cacá
 
-Aulas curtas de desenho com flores, usando o que tem no estojo, e a história da arte por trás delas. Site: https://caca-drawings.pages.dev
+Aulas curtas de desenho com flores, usando o que tem no estojo, e a história da arte por trás delas. Site: https://caca.marcondes.dev
 
 - **Publicação:** cada merge em `main` publica sozinho no Cloudflare Pages (`npm ci && npm run build`, saída em `dist`).
 - **Rodar aqui:** `npm install && npm run dev`. Testes: `npm test`.

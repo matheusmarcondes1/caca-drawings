@@ -18,7 +18,7 @@ export async function cifra(texto, p256dh, auth) {
 }
 export async function vapid(endpoint, jwk, pub) {
   const k = await crypto.subtle.importKey('jwk', jwk, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
-  const c = em64(te.encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' }))) + '.' + em64(te.encode(JSON.stringify({ aud: new URL(endpoint).origin, exp: Math.floor(Date.now() / 1000) + 43200, sub: 'https://caca-drawings.pages.dev' })));
+  const c = em64(te.encode(JSON.stringify({ typ: 'JWT', alg: 'ES256' }))) + '.' + em64(te.encode(JSON.stringify({ aud: new URL(endpoint).origin, exp: Math.floor(Date.now() / 1000) + 43200, sub: 'https://caca.marcondes.dev' })));
   return `vapid t=${c}.${em64(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, k, te.encode(c)))}, k=${pub}`;
 }
 const SERVICOS = [/^fcm\.googleapis\.com$/, /\.push\.apple\.com$/, /\.push\.services\.mozilla\.com$/, /\.notify\.windows\.com$/];
@@ -45,8 +45,8 @@ async function envia(env, i, msg) {
 const limpaEstado = (e) => { const p = e?.proxima; return { proxima: p && /^[a-z-]{1,30}$/.test(p.id) ? { id: p.id, nome: String(p.nome).slice(0, 40), min: Math.min(180, +p.min || 10) } : null, feitas: Math.max(0, Math.min(99, +e?.feitas || 0)), ultima: /^\d{4}-\d\d-\d\d$/.test(e?.ultima) ? e.ultima : null }; };
 export default {
   async fetch(req, env) {
-    const o = req.headers.get('origin') || '', ok = /^https:\/\/([a-z0-9-]+\.)?caca-drawings\.pages\.dev$/.test(o);
-    const H = { 'access-control-allow-origin': ok ? o : 'https://caca-drawings.pages.dev', 'access-control-allow-headers': 'content-type', 'access-control-allow-methods': 'GET,POST', 'access-control-max-age': '86400', vary: 'origin' };
+    const o = req.headers.get('origin') || '', ok = /^https:\/\/(caca\.marcondes\.dev|([a-z0-9-]+\.)?caca-drawings\.pages\.dev)$/.test(o);
+    const H = { 'access-control-allow-origin': ok ? o : 'https://caca.marcondes.dev', 'access-control-allow-headers': 'content-type', 'access-control-allow-methods': 'GET,POST', 'access-control-max-age': '86400', vary: 'origin' };
     const J = (d, status = 200) => Response.json(d, { status, headers: H }), rota = new URL(req.url).pathname;
     if (req.method === 'OPTIONS') return new Response(null, { headers: H });
     try {
