@@ -9,7 +9,7 @@ def get(u,n=60):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
         except urllib.error.HTTPError as e:
             if e.code!=429: raise
-            err=e; time.sleep(int(e.headers.get('retry-after') or 20)+1)
+            err=e; w=int(e.headers.get('retry-after') or 20)+1; print('429',w,u[:70],flush=True); time.sleep(w)
     raise err
 def api(host,**q):
     q.update(format='json',formatversion=2)
@@ -19,8 +19,9 @@ P='src/data/obras.json'; os.makedirs('src/data',exist_ok=True)
 out=json.load(open(P)) if os.path.exists(P) else {}
 from concurrent.futures import ThreadPoolExecutor
 L=[l.strip().split('|') for l in open('scripts/obras.txt') if l.strip()]
+SO=set(sys.argv[1:])
 base={x[0]:dict(titulo=x[2],artista=x[3],ano=x[4],mov=x[5]) for x in L}
-falta=[x for x in L if not(x[0] in out and os.path.exists(f'public/obras/{x[0]}.webp') and over.get(x[0],out[x[0]]['arquivo'])==out[x[0]]['arquivo'])]
+falta=[x for x in L if (not SO or x[0] in SO) and not(x[0] in out and os.path.exists(f'public/obras/{x[0]}.webp') and over.get(x[0],out[x[0]]['arquivo'])==out[x[0]]['arquivo'])]
 arq=dict((x[0],over[x[0]]) for x in falta if x[0] in over)
 wiki=[x for x in falta if x[0] not in arq]
 for k in range(0,len(wiki),50):

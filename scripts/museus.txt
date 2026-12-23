@@ -19,3 +19,8 @@ hokusai-peonia|CMA|123249|Cesto de peônias|Katsushika Hokusai|c. 1810|ukiyoe
 fantin|MET|438031|Flores de verão|Henri Fantin-Latour|1880|realismo
 magnolia|AIC|100829|Magnólias sobre veludo azul|Martin Johnson Heade|c. 1890|romantismo
 kandinsky|AIC|8991|Improvisação nº 30|Wassily Kandinsky|1913|abstracao
+papoulas|AIC|4783|Campo de papoulas em Giverny|Claude Monet|1890–1891|impressionismo
+rivera|AIC|26728|Diego Rivera|Amedeo Modigliani|1915|modernismo
+coroacao|AIC|75644|Pedra da coroação de Moctezuma II|Escultores mexicas|c. 1503|americas
+mondrian|AIC|109819|Composição em losango|Piet Mondrian|1921|abstracao
+redon-papoulas|AIC|94240|Papoulas e margaridas|Odilon Redon|c. 1867|realismo

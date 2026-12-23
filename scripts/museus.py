@@ -12,5 +12,7 @@ def um(l):
         p=f'public/obras/{id}.webp'; im=Image.open(io.BytesIO(g(u))).convert('RGB'); im.thumbnail((1100,1100)); im.save(p,quality=78,method=6); th=im.copy(); th.thumbnail((360,360)); th.save(f'public/obras/{id}-p.webp',quality=72,method=6)
         return id,dict(titulo=t,artista=a,ano=ano,mov=mov,w=im.width,h=im.height,cor='#%02x%02x%02x'%im.resize((1,1)).getpixel((0,0)),fonte=f,licenca='CC0',credito=c,via=c)
     except Exception as e: print('ERRO',id,repr(e)[:150]); return None
-with ThreadPoolExecutor(6) as ex: r=dict(x for x in ex.map(um,open('scripts/museus.txt')) if x)
+P='src/data/museus.json'; r=json.load(open(P)) if os.path.exists(P) else {}
+L=[l for l in open('scripts/museus.txt') if l.strip() and not(l.split('|')[0] in r and os.path.exists(f"public/obras/{l.split('|')[0]}.webp"))]
+with ThreadPoolExecutor(4) as ex: r.update(x for x in ex.map(um,L) if x)
 json.dump(r,open('src/data/museus.json','w'),ensure_ascii=False,indent=1); print(len(r))

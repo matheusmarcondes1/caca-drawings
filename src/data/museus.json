@@ -271,5 +271,70 @@
   "licenca": "CC0",
   "credito": "Art Institute of Chicago",
   "via": "Art Institute of Chicago"
+ },
+ "papoulas": {
+  "titulo": "Campo de papoulas em Giverny",
+  "artista": "Claude Monet",
+  "ano": "1890–1891",
+  "mov": "impressionismo",
+  "w": 843,
+  "h": 547,
+  "cor": "#75889e",
+  "fonte": "https://www.artic.edu/artworks/4783",
+  "licenca": "CC0",
+  "credito": "Art Institute of Chicago",
+  "via": "Art Institute of Chicago"
+ },
+ "rivera": {
+  "titulo": "Diego Rivera",
+  "artista": "Amedeo Modigliani",
+  "ano": "1915",
+  "mov": "modernismo",
+  "w": 843,
+  "h": 1077,
+  "cor": "#d2bc8e",
+  "fonte": "https://www.artic.edu/artworks/26728",
+  "licenca": "CC0",
+  "credito": "Art Institute of Chicago",
+  "via": "Art Institute of Chicago"
+ },
+ "coroacao": {
+  "titulo": "Pedra da coroação de Moctezuma II",
+  "artista": "Escultores mexicas",
+  "ano": "c. 1503",
+  "mov": "americas",
+  "w": 843,
+  "h": 1088,
+  "cor": "#767369",
+  "fonte": "https://www.artic.edu/artworks/75644",
+  "licenca": "CC0",
+  "credito": "Art Institute of Chicago",
+  "via": "Art Institute of Chicago"
+ },
+ "mondrian": {
+  "titulo": "Composição em losango",
+  "artista": "Piet Mondrian",
+  "ano": "1921",
+  "mov": "abstracao",
+  "w": 843,
+  "h": 843,
+  "cor": "#cdcdca",
+  "fonte": "https://www.artic.edu/artworks/109819",
+  "licenca": "CC0",
+  "credito": "Art Institute of Chicago",
+  "via": "Art Institute of Chicago"
+ },
+ "redon-papoulas": {
+  "titulo": "Papoulas e margaridas",
+  "artista": "Odilon Redon",
+  "ano": "c. 1867",
+  "mov": "realismo",
+  "w": 843,
+  "h": 670,
+  "cor": "#2b2213",
+  "fonte": "https://www.artic.edu/artworks/94240",
+  "licenca": "CC0",
+  "credito": "Art Institute of Chicago",
+  "via": "Art Institute of Chicago"
  }
 }
