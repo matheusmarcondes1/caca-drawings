@@ -1,0 +1,100 @@
+lascaux|Lascaux|Touros de Lascaux|Povos de Lascaux|c. 17000 a.C.|rupestre
+capivara|Serra da Capivara National Park|Pinturas da Serra da Capivara|Povos da Serra da Capivara|c. 10000 a.C.|rupestre
+nefertiti|Nefertiti Bust|Busto de Nefertiti|Tutemés|c. 1345 a.C.|egito
+tutankhamon|Mask of Tutankhamun|Máscara de Tutancâmon|Ourives egípcios|c. 1323 a.C.|egito
+discobolo|Discobolus|Discóbolo|Míron (cópia romana)|c. 450 a.C.|classico
+milo|Venus de Milo|Vênus de Milo|Alexandre de Antioquia|c. 130 a.C.|classico
+samotracia|Winged Victory of Samothrace|Vitória de Samotrácia|Autoria desconhecida|c. 190 a.C.|classico
+marajoara|Marajoara culture|Urna marajoara|Povos do Marajó|c. 400–1400|marajoara
+teodora|Basilica of San Vitale|Mosaicos de San Vitale|Oficina bizantina|547|medieval
+unicornio|The Lady and the Unicorn|A dama e o unicórnio|Ateliê flamengo|c. 1500|medieval
+fankuan|Travelers among Mountains and Streams|Viajantes entre montanhas e riachos|Fan Kuan|c. 1000|china
+qingming|Along the River During the Qingming Festival|Ao longo do rio no festival Qingming|Zhang Zeduan|c. 1100|china
+ife|Bronze Head from Ife|Cabeça de Ifé|Artistas iorubás|c. 1300|africa
+idia|Benin ivory mask|Máscara da rainha Idia|Artistas do Benim|século XVI|africa
+venus|The Birth of Venus|O nascimento de Vênus|Sandro Botticelli|c. 1485|renascimento
+monalisa|Mona Lisa|Mona Lisa|Leonardo da Vinci|c. 1503|renascimento
+vitruviano|Vitruvian Man|Homem vitruviano|Leonardo da Vinci|c. 1490|renascimento
+scapigliata|La Scapigliata|La Scapigliata|Leonardo da Vinci|c. 1508|renascimento
+atenas|The School of Athens|A escola de Atenas|Rafael|1511|renascimento
+adao|The Creation of Adam|A criação de Adão|Michelangelo|1512|renascimento
+maos|Praying Hands (Dürer)|Mãos em oração|Albrecht Dürer|1508|renascimento
+lebre|Young Hare|Lebre jovem|Albrecht Dürer|1502|renascimento
+melancolia|Melencolia I|Melancolia I|Albrecht Dürer|1514|renascimento
+mateus|The Calling of St Matthew (Caravaggio)|A vocação de São Mateus|Caravaggio|1600|barroco
+judite|Judith Slaying Holofernes (Artemisia Gentileschi, Florence)|Judite decapitando Holofernes|Artemisia Gentileschi|c. 1620|barroco
+perola|Girl with a Pearl Earring|Moça com brinco de pérola|Johannes Vermeer|c. 1665|barroco
+meninas|Las Meninas|As meninas|Diego Velázquez|1656|barroco
+ronda|The Night Watch|A ronda noturna|Rembrandt|1642|barroco
+latour|Magdalene with the Smoking Flame|Madalena com a chama fumegante|Georges de La Tour|c. 1640|barroco
+taj|Taj Mahal|Taj Mahal|Ustad Ahmad Lahauri|1632–1653|islamica
+alhambra|Alhambra|Alhambra|Artesãos nacéridas|século XIV|islamica
+profetas|Sanctuary of Bom Jesus de Matosinhos|Santuário de Bom Jesus de Matosinhos|Aleijadinho|1805|barrocobr
+ouropreto|Church of Saint Francis of Assisi (Ouro Preto)|Igreja de São Francisco de Assis|Aleijadinho e Mestre Ataíde|1766–1812|barrocobr
+horacios|Oath of the Horatii|O juramento dos Horácios|Jacques-Louis David|1784|neoclassico
+marat|The Death of Marat|A morte de Marat|Jacques-Louis David|1793|neoclassico
+debret|Jean-Baptiste Debret|Cenas do Brasil|Jean-Baptiste Debret|1816–1831|neoclassico
+viajante|Wanderer above the Sea of Fog|Viajante sobre o mar de névoa|Caspar David Friedrich|c. 1818|romantismo
+liberdade|Liberty Leading the People|A liberdade guiando o povo|Eugène Delacroix|1830|romantismo
+tresmaio|The Third of May 1808|Três de maio de 1808|Francisco de Goya|1814|romantismo
+ipiranga|Independence or Death (painting)|Independência ou morte!|Pedro Américo|1888|romantismo
+missa|The First Mass in Brazil|Primeira missa no Brasil|Victor Meirelles|1861|romantismo
+turner|The Fighting Temeraire|O Temeraire|J. M. W. Turner|1839|romantismo
+onda|The Great Wave off Kanagawa|A grande onda de Kanagawa|Katsushika Hokusai|c. 1831|ukiyoe
+fuji|Fine Wind, Clear Morning|Fuji vermelho|Katsushika Hokusai|c. 1831|ukiyoe
+chuva|Sudden Shower over Shin-Ōhashi Bridge and Atake|Chuva súbita sobre a ponte|Utagawa Hiroshige|1857|ukiyoe
+respigadoras|The Gleaners|As respigadoras|Jean-François Millet|1857|realismo
+caipira|Caipira picando fumo|Caipira picando fumo|Almeida Júnior|1893|realismo
+quebrapedras|The Stone Breakers|Os quebradores de pedra|Gustave Courbet|1849|realismo
+nascente|Impression, Sunrise|Impressão, nascer do sol|Claude Monet|1872|impressionismo
+nenufares|Water Lilies (Monet series)|Nenúfares|Claude Monet|c. 1906|impressionismo
+degas|The Dance Class (Degas, Metropolitan Museum of Art)|A aula de dança|Edgar Degas|1874|impressionismo
+morisot|The Cradle (Morisot)|O berço|Berthe Morisot|1872|impressionismo
+renoir|Bal du moulin de la Galette|Baile no Moulin de la Galette|Pierre-Auguste Renoir|1876|impressionismo
+noite|The Starry Night|A noite estrelada|Vincent van Gogh|1889|pos
+girassois|Sunflowers (Van Gogh series)|Girassóis|Vincent van Gogh|1888|pos
+macas|The Basket of Apples|A cesta de maçãs|Paul Cézanne|c. 1893|pos
+seurat|A Sunday Afternoon on the Island of La Grande Jatte|Uma tarde na Grande Jatte|Georges Seurat|1886|pos
+gauguin|Where Do We Come From? What Are We? Where Are We Going?|De onde viemos? O que somos? Para onde vamos?|Paul Gauguin|1897|pos
+beijo|The Kiss (Klimt)|O beijo|Gustav Klimt|1908|nouveau
+adele|Portrait of Adele Bloch-Bauer I|Retrato de Adele Bloch-Bauer I|Gustav Klimt|1907|nouveau
+mucha|Alphonse Mucha|Cartazes de Mucha|Alphonse Mucha|c. 1896|nouveau
+grito|The Scream|O grito|Edvard Munch|1893|expressionismo
+cavalos|The Large Blue Horses|Os grandes cavalos azuis|Franz Marc|1911|expressionismo
+kollwitz|Käthe Kollwitz|Gravuras de Kollwitz|Käthe Kollwitz|c. 1900|expressionismo
+gris|Portrait of Pablo Picasso (Gris)|Retrato de Picasso|Juan Gris|1912|cubismo
+delaunay|Simultaneous Windows on the City|Janelas simultâneas|Robert Delaunay|1912|cubismo
+composicao8|Composition VIII|Composição VIII|Wassily Kandinsky|1923|abstracao
+klint|Hilma af Klint|As dez maiores|Hilma af Klint|1907|abstracao
+mondrian|Composition with Red Blue and Yellow|Composição com vermelho, azul e amarelo|Piet Mondrian|1930|abstracao
+quadrado|Black Square (painting)|Quadrado negro|Kazimir Malevich|1915|abstracao
+fonte|Fountain (Duchamp)|A fonte|Marcel Duchamp|1917|dada
+moai|Moai|Moais|Povo rapanui|c. 1250–1500|oceania
+cao|Aztec sun stone|Pedra do Sol|Astecas|c. 1500|americas
+machu|Machu Picchu|Machu Picchu|Incas|c. 1450|americas
+guerreiros|Terracotta Army|Exército de terracota|Artesãos da dinastia Qin|c. 210 a.C.|china
+kailasa|Kailasa Temple, Ellora|Templo de Kailasa, Ellora|Artesãos rashtrakutas|século VIII|india
+nataraja|Nataraja|Shiva Nataraja|Artistas chola|século XI|india
+akbar|Akbarnama|Miniaturas do Akbarnama|Ateliê mogol|c. 1590|india
+gize|Great Pyramid of Giza|Pirâmide de Gizé|Egípcios|c. 2560 a.C.|egito
+zimbabwe|Great Zimbabwe|Grande Zimbábue|Povo xona|séculos XI–XV|africa
+lalibela|Church of Saint George, Lalibela|Igreja de São Jorge, Lalibela|Reino da Etiópia|c. 1200|africa
+nuvens|Wivenhoe Park (painting)|Wivenhoe Park|John Constable|1816|romantismo
+galileu|Sidereus Nuncius|Desenhos da Lua|Galileu Galilei|1610|barroco
+nery|Ismael Nery|Obras de Ismael Nery|Ismael Nery|c. 1927|modernismo
+primavera|Primavera (Botticelli)|A primavera|Sandro Botticelli|c. 1480|renascimento
+relva|Great Piece of Turf|Grande tufo de relva|Albrecht Dürer|1503|renascimento
+belem|Star of Bethlehem (Leonardo)|Estrela-de-belém|Leonardo da Vinci|c. 1506|renascimento
+bosschaert|Ambrosius Bosschaert|Vaso de flores|Ambrosius Bosschaert|c. 1618|barroco
+ruysch|Rachel Ruysch|Natureza-morta com flores|Rachel Ruysch|c. 1700|barroco
+tulipa|Semper Augustus|Tulipa Semper Augustus|Autoria desconhecida|século XVII|barroco
+merian|Maria Sibylla Merian|Metamorfose dos insetos do Suriname|Maria Sibylla Merian|1705|barroco
+redoute|Pierre-Joseph Redouté|As rosas|Pierre-Joseph Redouté|c. 1820|romantismo
+north|Marianne North|Flora brasileira|Marianne North|c. 1873|realismo
+papoulas|Poppy Field (Monet)|Campo de papoulas|Claude Monet|1873|impressionismo
+amendoeira|Almond Blossoms|Amendoeira em flor|Vincent van Gogh|1890|pos
+iris|Irises (painting)|Íris|Vincent van Gogh|1889|pos
+korin|Irises screen|Biombo dos íris|Ogata Kōrin|c. 1705|ukiyoe
+morris|Strawberry Thief (William Morris)|O ladrão de morangos|William Morris|1883|nouveau
+redon|Odilon Redon|Flores de Redon|Odilon Redon|c. 1912|nouveau
+ameixeira|Plum Park in Kameido|Jardim de ameixeiras em Kameido|Utagawa Hiroshige|1857|ukiyoe

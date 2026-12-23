@@ -1,0 +1,54 @@
+{
+ "capivara": {
+  "titulo": "Pinturas da Serra da Capivara",
+  "artista": "Povos da Serra da Capivara",
+  "ano": "c. 10000 a.C.",
+  "mov": "rupestre",
+  "w": 1100,
+  "h": 729,
+  "cor": "#4e4633",
+  "arquivo": "Canoas_-_Vale_Verde.JPG",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Canoas_-_Vale_Verde.JPG",
+  "licenca": "CC BY-SA 3.0",
+  "credito": "Diego Rego Monteiro"
+ },
+ "nefertiti": {
+  "titulo": "Busto de Nefertiti",
+  "artista": "Tutemés",
+  "ano": "c. 1345 a.C.",
+  "mov": "egito",
+  "w": 751,
+  "h": 1100,
+  "cor": "#413020",
+  "arquivo": "Nofretete_Neues_Museum.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+  "licenca": "CC BY-SA 3.0",
+  "credito": "Philip Pikart"
+ },
+ "tutankhamon": {
+  "titulo": "Máscara de Tutancâmon",
+  "artista": "Ourives egípcios",
+  "ano": "c. 1323 a.C.",
+  "mov": "egito",
+  "w": 880,
+  "h": 1100,
+  "cor": "#5e5347",
+  "arquivo": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+  "licenca": "Public domain",
+  "credito": "Roland Unger"
+ },
+ "milo": {
+  "titulo": "Vênus de Milo",
+  "artista": "Alexandre de Antioquia",
+  "ano": "c. 130 a.C.",
+  "mov": "classico",
+  "w": 585,
+  "h": 1100,
+  "cor": "#655448",
+  "arquivo": "Front_views_of_the_Venus_de_Milo.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Front_views_of_the_Venus_de_Milo.jpg",
+  "licenca": "CC BY-SA 4.0",
+  "credito": "Livioandronico2013"
+ }
+}
