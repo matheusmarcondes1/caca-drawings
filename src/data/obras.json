@@ -778,5 +778,18 @@
   "fonte": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
   "licenca": "Public domain",
   "credito": "Edvard Munch"
+ },
+ "ife": {
+  "titulo": "Cabeça de Ifé",
+  "artista": "Artistas iorubás",
+  "ano": "c. 1300",
+  "mov": "africa",
+  "w": 828,
+  "h": 1100,
+  "cor": "#8a6e55",
+  "arquivo": "Ife sculpture Inv.A96-1-4.jpg",
+  "fonte": "https://commons.wikimedia.org/wiki/File:Ife_sculpture_Inv.A96-1-4.jpg",
+  "licenca": "Public domain",
+  "credito": "Unknown artistUnknown artist"
  }
 }
