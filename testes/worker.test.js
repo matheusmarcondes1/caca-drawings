@@ -19,7 +19,7 @@ test('só aceita serviços de push conhecidos', () => {
 });
 test('mensagens sem buracos', () => { for (const e of [null, { proxima: { id: 'rosa', nome: 'Rosa', min: 45 }, feitas: 3 }, { proxima: { id: 'rosa', nome: 'Rosa', min: 45 }, feitas: 0 }]) for (let s = 0; s < 1; s += 0.1) { const m = mensagem(e, s); assert.ok(!/undefined|null/.test(JSON.stringify(m))); } });
 test('conteúdo íntegro', () => {
-  const O = JSON.parse(fs.readFileSync('src/data/obras.json')), M = new Set(MOVS.map((m) => m.id)), A = new Set(AULAS.map((a) => a.id)); const falta = [];
+  const J = (f) => JSON.parse(fs.readFileSync(`src/data/${f}.json`)), O = { ...J('obras'), ...J('museus') }, M = new Set(MOVS.map((m) => m.id)), A = new Set(AULAS.map((a) => a.id)); const falta = [];
   for (const a of AULAS) { assert.equal(a.passos.length, 5, a.id); assert.ok(M.has(a.mov), a.id); a.kit.forEach((k) => assert.ok(KIT[k], a.id + k)); a.passos.forEach((p) => assert.ok(KIT[p[2]], a.id + p[2])); if (!O[a.obra]) falta.push(a.obra); for (let i = 1; i < 6; i++) assert.ok(fs.existsSync(`public/aulas/${a.id}-${i}.webp`), a.id + i); assert.ok(fs.existsSync(`public/jardim/${a.id}.webp`), a.id); }
   for (const m of MOVS) { assert.ok(A.has(m.aula), m.id); assert.ok(m.q.o[m.q.c]); }
   for (const t of TEMPO) for (const e of t.e) { assert.ok(REGIOES[e[0]]); if (e[3] && !O[e[3]]) falta.push(e[3]); }

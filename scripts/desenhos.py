@@ -278,9 +278,8 @@ def buque():
     cons=[circ(450,360,400,330),circ(*P(-.08,.2),160,145),circ(*P(.85,0),125),circ(*P(-.82,.72),150),circ(*P(.12,1.32),115),circ(*P(.92,.88),85)]+[circ(*P(x,y),k*220) for x,y,k in [(-.92,-.12,.42),(.42,.78,.34),(-.42,-.42,.34),(.38,-.5,.36),(-.36,1.18,.32)]]+[curva([(450+s*x*215,470-y*215) for x,y in pf]) for s in(1,-1)]
     etapas('buque',c,cons,liso=(0,.3,.15),extra=lambda k:[(lapis(ch,np.zeros((N,N)),.6)*(k>4),GRAF)])
 def mestre():
-    from scipy.ndimage import sobel
-    im=Image.open('scripts/fontes/belem.jpg').convert('L'); w,h=im.size; s=min(w,h); im=im.crop(((w-s)//2,(h-s)//2,(w+s)//2,(h+s)//2)).resize((N,N),Image.LANCZOS); a=np.asarray(im)/255.; bg=G(a,60); t=np.clip((bg-a)*2.6-.06,0,1); t2=G(t,1)
-    g=[np.array([(k*N/6,8),(k*N/6,N-8)]) for k in range(1,6)]+[np.array([(8,k*N/6),(N-8,k*N/6)]) for k in range(1,6)]; GR=linhas(g,1.4,.4,.3)
+    im=Image.open('public/obras/redoute.webp').convert('L'); w,h=im.size; s=int(w*.94); x0=int(w*.03); y0=int(h*.035); im=im.crop((x0,y0,x0+s,y0+s)).resize((N,N),Image.LANCZOS); a=np.asarray(im)/255.; bg=np.percentile(a,85); t=np.clip((bg-.02-a)*1.75,0,1); t2=G(t,1)
+    g=[np.array([(k*N/6,8),(k*N/6,N-8)]) for k in range(1,6)]+[np.array([(8,k*N/6),(N-8,k*N/6)]) for k in range(1,6)]; GR=linhas(g,1.7,.7,.3)
     bl=np.clip(G(t,16)*1.6,0,.5); con=np.clip((G(t,1.2)-G(t,5))*3.2,0,1)
     grava('mestre',[compor([(GR,GRAF)]),compor([(GR,GRAF),(lapis(bl,None,.2),SANG)]),compor([(GR*.6,GRAF),(con*.7*(1+.2*GRAO),SANG)]),compor([(np.minimum(t2*1.2,.55)*(1+.15*GRAO),SANG),(con*.5,SANG)]),compor([(np.clip(t*1.35,0,1)*(1+.1*GRAO),SANG)])])
 AULAS=dict(lavanda=lavanda,margarida=margarida,tulipa=tulipa,dente=dente,cerejeira=cerejeira,rosacea=rosacea,nevoa=nevoa,papoula=papoula,girassol=girassol,gota=gota,copo=copo,lotus=lotus,hibisco=hibisco,ninfeia=ninfeia,vaso=vaso,rosa=rosa,lirio=lirio,iris=iris,peonia=peonia,buque=buque,mestre=mestre)

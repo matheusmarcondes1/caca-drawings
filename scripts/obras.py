@@ -47,8 +47,8 @@ def baixa(id):
         else: im=ImageOps.exif_transpose(Image.open(io.BytesIO(get(i.get('thumburl') or i['url'],8)))).convert('RGB'); im.thumbnail((1100,1100))
         (id in over or not os.path.exists(arqv)) and im.save(arqv,quality=78,method=6); th=im.copy(); th.thumbnail((360,360)); th.save(f'public/obras/{id}-p.webp',quality=72,method=6)
         out[id]=dict(base[id],w=im.width,h=im.height,cor='#%02x%02x%02x'%im.resize((1,1)).getpixel((0,0)),arquivo=f,fonte=i['descriptionurl'],licenca=clean(m.get('LicenseShortName',{}).get('value')),credito=clean(m.get('Artist',{}).get('value'))[:120])
-        print('ok',id,f,'|',out[id]['licenca'])
+        print('ok',id,f,'|',out[id]['licenca']); json.dump(out,open(P,'w'),ensure_ascii=False,indent=1)
     except Exception as e: print('ERRO',id,repr(e)[:120])
-with ThreadPoolExecutor(2) as ex: list(ex.map(baixa,ids))
+with ThreadPoolExecutor(1) as ex: list(ex.map(baixa,sorted(ids,key=lambda i:not os.path.exists(f'public/obras/{i}.webp') or i in over)))
 out={k:{**out[k],**base[k]} for k in base if k in out}
 json.dump(out,open(P,'w'),ensure_ascii=False,indent=1)

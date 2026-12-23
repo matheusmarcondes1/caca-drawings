@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import OBRAS from './data/obras.json';
+import COMMONS from './data/obras.json';
+import MUSEUS from './data/museus.json';
 import { KIT } from './data/kit.js';
 import { mov } from './data/movimentos.js';
 import { X, ExternalLink } from 'lucide-preact';
+const OBRAS = { ...COMMONS, ...MUSEUS };
 // ---- rotas ----
 const ouv = new Set();
 export function vai(u, troca) { if (u === location.pathname + location.search) return; const f = () => { history[troca ? 'replaceState' : 'pushState']({}, '', u); ouv.forEach((g) => g()); scrollTo(0, 0); }; f(); }
@@ -23,7 +25,7 @@ export function Quadro({ id, fecha }) {
     <figure><div class="quadro-img"><Img id={id} grande loading="eager" /></div>
       <figcaption><h2>{o.titulo}</h2><p>{o.artista}, {o.ano}</p>
         <div class="linha">{m && <A class="pilula" href={`/estilos/${m.id}`} onClickCapture={() => d.current.close()}>{m.nome}</A>}<a class="pilula vaz" href={o.fonte} target="_blank" rel="noopener">Ver em alta <ExternalLink size={14} /></a></div>
-        <small>{o.credito ? `Imagem: ${o.credito}. ` : ''}{o.licenca}, via Wikimedia Commons.</small></figcaption></figure></dialog>;
+        <small>{o.credito ? `Imagem: ${o.credito}. ` : ''}{o.licenca}, via {o.via || 'Wikimedia Commons'}.</small></figcaption></figure></dialog>;
 }
 export function Obra({ id, cl = '', children }) { const [v, s] = useState(false); if (!obra(id)) return null; return <><button class={'obra ' + cl} onClick={() => s(true)}>{children || <Img id={id} />}</button>{v && <Quadro id={id} fecha={() => s(false)} />}</>; }
 // ---- peças ----

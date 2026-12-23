@@ -1,0 +1,21 @@
+korin|MET|39664|Íris em Yatsuhashi|Ogata Kōrin|c. 1710|ukiyoe
+bosschaert|CMA|136207|Flores num copo|Ambrosius Bosschaert|1606|barroco
+brueghel|AIC|64029|Buquê em vaso de barro|Jan Brueghel, o Velho|c. 1610|barroco
+redoute|MET|762055|Rosa “Imperatriz Josefina”|Pierre-Joseph Redouté|1817–1824|romantismo
+merian|MET|399922|Alcaparra, tojo e besouro|Maria Sibylla Merian|1693|barroco
+redon|MET|437378|Buquê num vaso chinês|Odilon Redon|c. 1912|nouveau
+morris|MET|384017|Margarida|William Morris|1864|nouveau
+nenufares|AIC|16568|Nenúfares|Claude Monet|1906|impressionismo
+kollwitz|CMA|115534|Autorretrato|Käthe Kollwitz|1934|expressionismo
+mucha|AIC|182672|Mulher com margarida|Alphonse Mucha|c. 1898|nouveau
+iris|MET|436528|Íris|Vincent van Gogh|1890|pos
+rosas|MET|436534|Rosas|Vincent van Gogh|1890|pos
+tulipa|CMA|329319|Estudo de tulipa|Pieter Holsteyn II|c. 1645|barroco
+ameixeira|AIC|26577|Jardim de ameixeiras em Kameido|Utagawa Hiroshige|1857|ukiyoe
+nataraja|CMA|111811|Shiva Nataraja|Artistas chola|século XI|india
+akbar|MET|446161|Akbar caçando|Ateliê mogol|fim do século XVI|india
+peonia|CMA|143237|Peônia|Yun Shouping|1685|china
+hokusai-peonia|CMA|123249|Cesto de peônias|Katsushika Hokusai|c. 1810|ukiyoe
+fantin|MET|438031|Flores de verão|Henri Fantin-Latour|1880|realismo
+magnolia|AIC|100829|Magnólias sobre veludo azul|Martin Johnson Heade|c. 1890|romantismo
+kandinsky|AIC|8991|Improvisação nº 30|Wassily Kandinsky|1913|abstracao

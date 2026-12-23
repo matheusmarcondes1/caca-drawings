@@ -1,4 +1,4 @@
--- Avisos do Ateliê da Cacá. Schema próprio, não exposto na API; o Worker só fala com public.caca_api.
+-- Aplicado no projeto Supabase provisório. Avisos do Ateliê da Cacá. Schema próprio, não exposto na API; o Worker só fala com public.caca_api.
 create schema if not exists caca;
 revoke all on schema caca from public, anon, authenticated;
 create table caca.chave (id int primary key default 1 check (id = 1), hash text not null);

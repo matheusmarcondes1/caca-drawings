@@ -20,7 +20,7 @@ function Pergunta({ q, fim }) {
   return <div class="pergunta"><p>{q.p}</p>{q.o.map((o, i) => <button key={i} disabled={r !== null} class={r === null ? '' : i === q.c ? 'certa' : i === r ? 'errada' : 'apaga'} onClick={() => { sr(i); fim?.(i === q.c); }}>{o}{r !== null && i === q.c && <Check size={18} />}</button>)}<p class="porque" aria-live="polite">{r !== null && <><b>{r === q.c ? 'Isso.' : 'Quase.'}</b> {q.r}</>}</p></div>;
 }
 export function Estilo({ id }) {
-  const s = useEstado(), m = mov(id); if (!m) return <Estilos />;
+  const s = useEstado(), m = mov(id), q = useMemo(() => m && embaralha(m.q), [id]); if (!m) return <Estilos />;
   const os = obrasDe(id).filter((o) => o.id !== capa(m)), a = aula(m.aula);
   return <article class="estilo"><div class="cartaz"><Fundo m={m} grande /><button class="redondo volta" aria-label="Voltar" onClick={() => volta('/estilos')}><X size={20} /></button><Curtir id={id} s={s} /><div><h1>{m.nome}</h1><p>{m.quando}, {m.onde}</p></div></div>
     <div class="miolo"><p class="abre">{m.x}</p>
@@ -28,14 +28,15 @@ export function Estilo({ id }) {
       {(os.length > 0 || m.links) && <section><h2>Obras para guardar</h2><div class="galeria">{capa(m) && <Obra id={capa(m)}><Img id={capa(m)} /><Leg id={capa(m)} /></Obra>}{os.map((o) => <Obra id={o.id}><Img id={o.id} /><Leg id={o.id} /></Obra>)}{m.links?.map(([t, d, u]) => <a class="obra fora" href={u} target="_blank" rel="noopener" style={{ '--a': m.pal[0], '--b': m.pal[3] }}><b>{t}</b><span>{d}</span><em>Ver a obra <ExternalLink size={14} /></em></a>)}</div></section>}
       <p class="florepoca clara"><Flower2 size={22} />{m.flor}</p>
       <section class="desenhe"><A href={`/aulas/${a.id}`}><img src={`/aulas/${a.id}-5.webp`} alt="" width="900" height="900" loading="lazy" /><span><b>Desenhe nesse clima</b>{a.nome}, {a.min} min</span><ArrowRight size={20} /></A><A href={`/tempo?i=${noTempo(id)}`}><Globe2 size={28} strokeWidth={1.4} /><span><b>E no resto do mundo?</b>Veja a mesma época no mapa</span><ArrowRight size={20} /></A></section>
-      <section><h2>Cai no vestibular</h2><Pergunta q={m.q} /></section></div></article>;
+      <section><h2>Cai no vestibular</h2><Pergunta key={id} q={q} /></section></div></article>;
 }
 const Leg = ({ id }) => { const o = todas().find((x) => x.id === id); return <span class="leg"><b>{o.titulo}</b>{o.artista}</span>; };
 const mist = (l) => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const embaralha = (q) => { const o = mist(q.o.map((t, i) => [t, i === q.c])); return { ...q, o: o.map((x) => x[0]), c: o.findIndex((x) => x[1]) }; };
 export function rodada() {
   const obs = mist(todas().filter((o) => mov(o.mov))), usados = new Set(), im = [];
   for (const o of obs) { if (im.length === 5) break; if (usados.has(o.mov)) continue; usados.add(o.mov); const m = mov(o.mov), ops = mist([m, ...mist(MOVS.filter((x) => x.id !== o.mov)).slice(0, 3)]); im.push({ img: o.id, p: 'De que estilo é esta obra?', o: ops.map((x) => x.nome), c: ops.indexOf(m), r: `${o.titulo}, ${o.artista}. Repare: ${m.sinais[0].toLowerCase()}.` }); }
-  const tx = mist(MOVS).slice(0, 3).map((m) => { const o = mist(m.q.o.map((t, i) => [t, i === m.q.c])); return { ...m.q, o: o.map((x) => x[0]), c: o.findIndex((x) => x[1]) }; });
+  const tx = mist(MOVS).slice(0, 3).map((m) => embaralha(m.q));
   return mist([...im, ...tx]);
 }
 export function Jogo() {

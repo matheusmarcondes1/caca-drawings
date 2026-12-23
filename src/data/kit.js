@@ -1,6 +1,6 @@
 // x,y em % sobre a foto do estojo
 export const KIT = {
-  duro: { nome: 'Grafite duro', curto: 'H', x: 97, y: 55, cor: '#8b8794', faz: 'Linha fina e clara. Bom para o esboço que some depois.', truque: 'Quanto maior o número antes do H, mais claro e mais duro.', acha: 'Procure H, 2H, 3H… na ponta preta.' },
+  duro: { nome: 'Grafite duro', curto: 'H', x: 94.5, y: 60, cor: '#8b8794', faz: 'Linha fina e clara. Bom para o esboço que some depois.', truque: 'Quanto maior o número antes do H, mais claro e mais duro.', acha: 'Procure H, 2H, 3H… na ponta preta.' },
   medio: { nome: 'Grafite médio', curto: 'HB–2B', x: 78, y: 55, cor: '#5c5866', faz: 'O de todo dia: contorno e primeiras sombras.', truque: 'Incline o lápis e use a lateral da ponta para cobrir área.', acha: 'Procure HB, B e 2B na ponta preta.' },
   macio: { nome: 'Grafite macio', curto: '4B+', x: 59, y: 55, cor: '#2b2833', faz: 'Escuros de verdade, macio como manteiga.', truque: 'Deixe por último. Ele suja a mão e a folha: apoie num papel limpo.', acha: 'Procure 4B, 6B, 8B… na ponta preta.' },
   bastao: { nome: 'Bastões de grafite', curto: 'Bastão', x: 66, y: 21, cor: '#6d6a75', faz: 'Cobrem um céu inteiro em segundos.', truque: 'Use deitado, não de ponta.', acha: 'Pacotinho menor, em cima à direita.' },

@@ -33,7 +33,6 @@ profetas|Sanctuary of Bom Jesus de Matosinhos|Santuário de Bom Jesus de Matosin
 ouropreto|Church of Saint Francis of Assisi (Ouro Preto)|Igreja de São Francisco de Assis|Aleijadinho e Mestre Ataíde|1766–1812|barrocobr
 horacios|Oath of the Horatii|O juramento dos Horácios|Jacques-Louis David|1784|neoclassico
 marat|The Death of Marat|A morte de Marat|Jacques-Louis David|1793|neoclassico
-debret|Jean-Baptiste Debret|Cenas do Brasil|Jean-Baptiste Debret|1816–1831|neoclassico
 viajante|Wanderer above the Sea of Fog|Viajante sobre o mar de névoa|Caspar David Friedrich|c. 1818|romantismo
 liberdade|Liberty Leading the People|A liberdade guiando o povo|Eugène Delacroix|1830|romantismo
 tresmaio|The Third of May 1808|Três de maio de 1808|Francisco de Goya|1814|romantismo
@@ -47,7 +46,6 @@ respigadoras|The Gleaners|As respigadoras|Jean-François Millet|1857|realismo
 caipira|Caipira picando fumo|Caipira picando fumo|Almeida Júnior|1893|realismo
 quebrapedras|The Stone Breakers|Os quebradores de pedra|Gustave Courbet|1849|realismo
 nascente|Impression, Sunrise|Impressão, nascer do sol|Claude Monet|1872|impressionismo
-nenufares|Water Lilies (Monet series)|Nenúfares|Claude Monet|c. 1906|impressionismo
 degas|The Dance Class (Degas, Metropolitan Museum of Art)|A aula de dança|Edgar Degas|1874|impressionismo
 morisot|The Cradle (Morisot)|O berço|Berthe Morisot|1872|impressionismo
 renoir|Bal du moulin de la Galette|Baile no Moulin de la Galette|Pierre-Auguste Renoir|1876|impressionismo
@@ -58,10 +56,8 @@ seurat|A Sunday Afternoon on the Island of La Grande Jatte|Uma tarde na Grande J
 gauguin|Where Do We Come From? What Are We? Where Are We Going?|De onde viemos? O que somos? Para onde vamos?|Paul Gauguin|1897|pos
 beijo|The Kiss (Klimt)|O beijo|Gustav Klimt|1908|nouveau
 adele|Portrait of Adele Bloch-Bauer I|Retrato de Adele Bloch-Bauer I|Gustav Klimt|1907|nouveau
-mucha|Alphonse Mucha|Cartazes de Mucha|Alphonse Mucha|c. 1896|nouveau
 grito|The Scream|O grito|Edvard Munch|1893|expressionismo
 cavalos|The Large Blue Horses|Os grandes cavalos azuis|Franz Marc|1911|expressionismo
-kollwitz|Käthe Kollwitz|Gravuras de Kollwitz|Käthe Kollwitz|c. 1900|expressionismo
 gris|Portrait of Pablo Picasso (Gris)|Retrato de Picasso|Juan Gris|1912|cubismo
 delaunay|Simultaneous Windows on the City|Janelas simultâneas|Robert Delaunay|1912|cubismo
 composicao8|Composition VIII|Composição VIII|Wassily Kandinsky|1923|abstracao
@@ -74,8 +70,6 @@ cao|Aztec sun stone|Pedra do Sol|Astecas|c. 1500|americas
 machu|Machu Picchu|Machu Picchu|Incas|c. 1450|americas
 guerreiros|Terracotta Army|Exército de terracota|Artesãos da dinastia Qin|c. 210 a.C.|china
 kailasa|Kailasa Temple, Ellora|Templo de Kailasa, Ellora|Artesãos rashtrakutas|século VIII|india
-nataraja|Nataraja|Shiva Nataraja|Artistas chola|século XI|india
-akbar|Akbarnama|Miniaturas do Akbarnama|Ateliê mogol|c. 1590|india
 gize|Great Pyramid of Giza|Pirâmide de Gizé|Egípcios|c. 2560 a.C.|egito
 zimbabwe|Great Zimbabwe|Grande Zimbábue|Povo xona|séculos XI–XV|africa
 lalibela|Church of Saint George, Lalibela|Igreja de São Jorge, Lalibela|Reino da Etiópia|c. 1200|africa
@@ -84,17 +78,6 @@ galileu|Sidereus Nuncius|Desenhos da Lua|Galileu Galilei|1610|barroco
 nery|Ismael Nery|Obras de Ismael Nery|Ismael Nery|c. 1927|modernismo
 primavera|Primavera (Botticelli)|A primavera|Sandro Botticelli|c. 1480|renascimento
 relva|Great Piece of Turf|Grande tufo de relva|Albrecht Dürer|1503|renascimento
-belem|Star of Bethlehem (Leonardo)|Estrela-de-belém|Leonardo da Vinci|c. 1506|renascimento
-bosschaert|Ambrosius Bosschaert|Vaso de flores|Ambrosius Bosschaert|c. 1618|barroco
-ruysch|Rachel Ruysch|Natureza-morta com flores|Rachel Ruysch|c. 1700|barroco
-tulipa|Semper Augustus|Tulipa Semper Augustus|Autoria desconhecida|século XVII|barroco
-merian|Maria Sibylla Merian|Metamorfose dos insetos do Suriname|Maria Sibylla Merian|1705|barroco
-redoute|Pierre-Joseph Redouté|As rosas|Pierre-Joseph Redouté|c. 1820|romantismo
 north|Marianne North|Flora brasileira|Marianne North|c. 1873|realismo
 papoulas|Poppy Field (Monet)|Campo de papoulas|Claude Monet|1873|impressionismo
 amendoeira|Almond Blossoms|Amendoeira em flor|Vincent van Gogh|1890|pos
-iris|Irises (painting)|Íris|Vincent van Gogh|1889|pos
-korin|Irises screen|Biombo dos íris|Ogata Kōrin|c. 1705|ukiyoe
-morris|Strawberry Thief (William Morris)|O ladrão de morangos|William Morris|1883|nouveau
-redon|Odilon Redon|Flores de Redon|Odilon Redon|c. 1912|nouveau
-ameixeira|Plum Park in Kameido|Jardim de ameixeiras em Kameido|Utagawa Hiroshige|1857|ukiyoe
