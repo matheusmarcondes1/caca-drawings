@@ -1,7 +1,7 @@
-"""Gera as etapas de cada aula em public/aulas/<id>-<n>.webp. Uso: python3 scripts/desenhos.py [id ...]"""
+"""Gera as etapas de cada aula em public/passos/<id>-<n>.webp. Uso: python3 scripts/desenhos.py [id ...]"""
 import sys,os; sys.path.insert(0,'scripts')
 from lapis import *
-OUT='public/aulas/'; GA=2.39996; PI=np.pi
+OUT='public/passos/'; GA=2.39996; PI=np.pi
 os.makedirs(OUT,exist_ok=True)
 R=lambda s:np.random.default_rng(s)
 # ---------- flores ----------

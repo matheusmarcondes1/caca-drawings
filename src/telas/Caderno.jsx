@@ -11,7 +11,7 @@ export function Caderno() {
   useEffect(() => { carrega(); return () => urls.current.forEach(URL.revokeObjectURL); }, []);
   const poe = async (e) => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { await guardaFoto(f); se(''); await carrega(); } catch { se('Não consegui abrir essa foto. Tente outra.'); } };
   return <><Topo t="Caderno" x="Só você vê. As fotos ficam neste aparelho."><button class="botao peq" onClick={() => arq.current.click()}><Plus size={18} />Foto</button></Topo><input ref={arq} type="file" accept="image/*" hidden onChange={poe} />
-    <div class="miolo">{erro && <p role="alert" class="aviso">{erro}</p>}{l && !l.length && <div class="vazio-caderno"><img src="/aulas/tulipa-2.webp" alt="" width="900" height="900" /><p>Fotografe um desenho, mesmo inacabado. Daqui a um mês você vai querer comparar.</p><button class="botao" onClick={() => arq.current.click()}>Guardar o primeiro</button></div>}
+    <div class="miolo">{erro && <p role="alert" class="aviso">{erro}</p>}{l && !l.length && <div class="vazio-caderno"><img src="/passos/tulipa-2.webp" alt="" width="900" height="900" /><p>Fotografe um desenho, mesmo inacabado. Daqui a um mês você vai querer comparar.</p><button class="botao" onClick={() => arq.current.click()}>Guardar o primeiro</button></div>}
       {l?.length > 1 && <Compara a={l.at(-1)} b={l[0]} />}{l?.length > 0 && <div class="colagem">{l.map((f) => <button onClick={() => sa(f)}><img src={f.url} alt={`Desenho de ${dia(f.id)}`} /><span>{f.aula ? aula(f.aula)?.nome + ', ' : ''}{dia(f.id)}</span></button>)}</div>}</div>
     {ab && <Foto f={ab} fecha={() => sa(null)} apaga={async () => { await apagaFoto(ab.id); sa(null); carrega(); }} />}</>;
 }
@@ -21,7 +21,7 @@ export function Estojo() {
   const [k, sk] = useState('macio'), t = KIT[k], us = AULAS.filter((a) => a.kit.includes(k)).slice(0, 3);
   return <><Topo t="Seu estojo" x="Toque em cada coisa para saber o que ela faz." /><div class="estojo"><div class="estojo-foto"><img src="/estojo.webp" alt="Estojo aberto com lápis de grafite, carvão, esfuminhos e borrachas" width="1120" height="813" />{Object.entries(KIT).map(([id, x]) => <button class={k === id ? 'ativo' : ''} style={{ left: x.x + '%', top: x.y + '%' }} aria-label={x.nome} aria-pressed={k === id} onClick={() => sk(id)} />)}</div>
     <div class="estojo-lista" role="group" aria-label="Materiais">{Object.entries(KIT).map(([id, x]) => <button class={'pilula ' + (k === id ? 'escura' : '')} onClick={() => sk(id)}>{x.nome}</button>)}</div>
-    <section class="estojo-ficha" aria-live="polite" key={k}><i style={{ background: t.cor }} /><h2>{t.nome}</h2><p>{t.faz}</p><p class="truque">{t.truque}</p><small>{t.acha}</small>{us.length > 0 && <div class="usos">{us.map((a) => <A href={`/aulas/${a.id}`}><img src={`/aulas/${a.id}-5.webp`} alt="" width="900" height="900" loading="lazy" />{a.nome}</A>)}</div>}</section></div></>;
+    <section class="estojo-ficha" aria-live="polite" key={k}><i style={{ background: t.cor }} /><h2>{t.nome}</h2><p>{t.faz}</p><p class="truque">{t.truque}</p><small>{t.acha}</small>{us.length > 0 && <div class="usos">{us.map((a) => <A href={`/aulas/${a.id}`}><img src={`/passos/${a.id}-5.webp`} alt="" width="900" height="900" loading="lazy" />{a.nome}</A>)}</div>}</section></div></>;
 }
 export function Olho() {
   const [im, si] = useState(null), [g, sg] = useState(4), [m, sm] = useState('tons'), [erro, se] = useState(''), cv = useRef(), arq = useRef();

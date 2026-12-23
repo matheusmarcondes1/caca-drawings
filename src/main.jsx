@@ -31,5 +31,5 @@ render(<App />, document.getElementById('app'));
 if ('serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register('/sw.js').then(() => navigator.serviceWorker.ready).then(() => {
   // Instalado: guarda as aulas aos poucos, para funcionar sem internet.
   if (!instalado() || navigator.connection?.saveData) return;
-  setTimeout(async () => { const c = await caches.open('imagens-1'); for (const a of AULAS) for (const u of [`/jardim/${a.id}.webp`, ...[1, 2, 3, 4, 5].map((n) => `/aulas/${a.id}-${n}.webp`)]) { try { if (!(await c.match(u))) await c.add(u); } catch { return; } } }, 6000);
+  setTimeout(async () => { const c = await caches.open('imagens-1'); for (const a of AULAS) for (const u of [`/jardim/${a.id}.webp`, ...[1, 2, 3, 4, 5].map((n) => `/passos/${a.id}-${n}.webp`)]) { try { if (!(await c.match(u))) await c.add(u); } catch { return; } } }, 6000);
 });

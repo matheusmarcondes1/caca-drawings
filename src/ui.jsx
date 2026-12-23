@@ -34,7 +34,7 @@ export function Desenho({ id, passo = 5, alt, anima = true }) {
   const [par, s] = useState([passo, null]);
   useEffect(() => { s(([a]) => (a === passo ? [a, null] : [passo, a])); }, [passo, id]);
   const [at, ant] = par;
-  return <div class="folha">{ant && <img src={`/aulas/${id}-${ant}.webp`} alt="" width="900" height="900" />}<img key={id + at} class={anima ? 'risca' : ''} src={`/aulas/${id}-${at}.webp`} alt={alt || ''} width="900" height="900" /></div>;
+  return <div class="folha">{ant && <img src={`/passos/${id}-${ant}.webp`} alt="" width="900" height="900" />}<img key={id + at} class={anima ? 'risca' : ''} src={`/passos/${id}-${at}.webp`} alt={alt || ''} width="900" height="900" /></div>;
 }
 export function Petalas({ dias, tam = 92 }) { const n = dias.filter(Boolean).length; const L = ['S', 'T', 'Q', 'Q', 'S', 'S', 'D']; return <svg class="petalas" viewBox="-50 -50 100 100" width={tam} height={tam} role="img" aria-label={`Você desenhou em ${n} de 7 dias desta semana`}>{dias.map((d, i) => <g transform={`rotate(${(i * 360) / 7})`}><path d="M0-10C-15-22-13-46 0-47 13-46 15-22 0-10z" class={d ? 'cheia' : ''} /><text transform={`translate(0 -31) rotate(${(-i * 360) / 7})`} class={d ? 'cheia' : ''}>{L[i]}</text></g>)}<circle r="9.5" /></svg>; }
 export const Topo = ({ t, x, children }) => <header class="topo"><div><h1>{t}</h1>{x && <p>{x}</p>}</div>{children}</header>;
