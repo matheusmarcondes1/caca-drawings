@@ -1,4 +1,4 @@
-// Cada aula tem 5 passos, casados com public/aulas/<id>-1..5.webp
+// Cada aula tem 5 passos, casados com public/passos/<id>-1..5.webp
 export const NIVEIS = [
   { n: 1, nome: 'Semente', x: 'Bonito em minutos. Quase impossível de errar.' },
   { n: 2, nome: 'Broto', x: 'Truques de luz, mancha e borracha.' },

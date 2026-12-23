@@ -8,7 +8,7 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(fetch(e.request).then((r) => { if (r.ok) { const c = r.clone(); e.waitUntil(caches.open(CASCA).then((k) => k.put('/', c))); } return r; }).catch(() => caches.match('/')));
     return;
   }
-  const imagem = /^\/(aulas|obras|jardim)\//.test(u.pathname);
+  const imagem = /^\/(passos|obras|jardim)\//.test(u.pathname);
   e.respondWith(caches.match(e.request).then((m) => {
     const rede = () => fetch(e.request).then((r) => { if (r.ok && (imagem || u.pathname.startsWith('/assets/')) && !(r.headers.get('content-type') || '').includes('text/html')) { const c = r.clone(); e.waitUntil(caches.open(imagem ? IMG : CASCA).then((k) => k.put(e.request, c))); } return r; });
     if (m && imagem) { e.waitUntil(rede().catch(() => {})); return m; }
