@@ -9,7 +9,7 @@ def get(u,n=60):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
         except urllib.error.HTTPError as e:
             if e.code!=429: raise
-            err=e; time.sleep(int(e.headers.get('retry-after') or 20)+1)
+            err=e; w=int(e.headers.get('retry-after') or 20)+1; print('429',w,u[:70],flush=True); time.sleep(w)
     raise err
 def api(host,**q):
     q.update(format='json',formatversion=2)
