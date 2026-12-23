@@ -35,7 +35,7 @@ const mist = (l) => { const a = [...l]; for (let i = a.length - 1; i > 0; i--) {
 const embaralha = (q) => { const o = mist(q.o.map((t, i) => [t, i === q.c])); return { ...q, o: o.map((x) => x[0]), c: o.findIndex((x) => x[1]) }; };
 export function rodada() {
   const obs = mist(todas().filter((o) => mov(o.mov))), usados = new Set(), im = [];
-  for (const o of obs) { if (im.length === 5) break; if (usados.has(o.mov)) continue; usados.add(o.mov); const m = mov(o.mov), ops = mist([m, ...mist(MOVS.filter((x) => x.id !== o.mov)).slice(0, 3)]); im.push({ img: o.id, p: 'De que estilo é esta obra?', o: ops.map((x) => x.nome), c: ops.indexOf(m), r: `${o.titulo}, ${o.artista}. Repare: ${m.sinais[0].toLowerCase()}.` }); }
+  for (const o of obs) { if (im.length === 5) break; if (usados.has(o.mov)) continue; usados.add(o.mov); const m = mov(o.mov), ops = mist([m, ...mist(MOVS.filter((x) => x.id !== o.mov)).slice(0, 3)]); im.push({ img: o.id, p: 'De que estilo é esta obra?', o: ops.map((x) => x.nome), c: ops.indexOf(m), r: `${o.titulo}, ${o.artista}. ${m.nome}: ${m.sinais.join(', ').toLowerCase()}.` }); }
   const tx = mist(MOVS).slice(0, 3).map((m) => embaralha(m.q));
   return mist([...im, ...tx]);
 }
